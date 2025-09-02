@@ -1,0 +1,30 @@
+{
+  "targetDir": "target/classes",
+  "classes": [
+    {
+      "className": "com.jdragon.MyClass",
+      "annotations": [
+        {
+          "type": "javax.annotation.Generated",
+          "value": "PatchedByTool2"
+        }
+      ],
+      "modifyMethods": [
+        {
+          "name": "sayHello",
+          "body": "{ System.out.println(\"Hello, Patched!\"); }"
+        }
+      ],
+      "addMethods": [
+        {
+          "code": "public void newMethod() { System.out.println(\"New Method!\"); }"
+        }
+      ],
+      "removeMethods": [
+        {
+          "name": "oldMethod"
+        }
+      ]
+    }
+  ]
+}
